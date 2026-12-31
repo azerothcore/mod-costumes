@@ -18,6 +18,7 @@
 #include "Chat.h"
 #include "Costumes.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "SpellAuraEffects.h"
 #include "Time/GameTime.h"
 
